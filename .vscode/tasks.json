@@ -1,0 +1,23 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Clear notebook outputs",
+            "type": "shell",
+            "command": "python",
+            "args": [
+                "-m",
+                "jupyter",
+                "nbconvert",
+                "--clear-output",
+                "--inplace",
+                "notebooks/*.ipynb"
+            ],
+            "problemMatcher": [],
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            }
+        }
+    ]
+}
